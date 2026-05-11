@@ -58,36 +58,7 @@ const projects = [
   }
 ];
 
-const teamMembers = [
-  {
-    name: "Rushan Haque",
-    role: "Founder & Lead Engineer",
-    image: "assets/images/rushan.webp",
-    bio: "Visionary developer focused on high-performance systems and architectural excellence.",
-    links: { portfolio: "https://rushanhaque.online/", github: "#", linkedin: "#" }
-  },
-  {
-    name: "Adeeba Fatima Zaidi",
-    role: "UI/UX Strategist",
-    image: "assets/images/adeeba.webp",
-    bio: "Crafting intuitive digital experiences that balance aesthetics with functional precision.",
-    links: { portfolio: "https://adeebazaidiportfolio.vercel.app/", github: "#", linkedin: "#" }
-  },
-  {
-    name: "Saniya Mehdi",
-    role: "Creative Director",
-    image: "assets/images/saniya.webp",
-    bio: "Leading the creative vision to ensure brand consistency and visual innovation.",
-    links: { portfolio: "https://portfoliosaniyamehdi.vercel.app/", github: "#", linkedin: "#" }
-  },
-  {
-    name: "Mohammad Adi",
-    role: "Backend Architect",
-    image: "assets/images/adi.webp",
-    bio: "Designing robust, scalable server-side solutions for modern web applications.",
-    links: { portfolio: "#", github: "#", linkedin: "#" }
-  }
-];
+
 
 const testimonials = [
   { quote: "Atelys transformed our online presence completely. The attention to detail and understanding of our brand was exceptional.", name: "Danish Faiz", role: "CEO, Erfolg Living" },
@@ -182,89 +153,11 @@ const testimonials = [
   grid.innerHTML = html;
 })();
 
-// ── TEAM ─────────────────────────────────────────────────
 
-(function renderTeam() {
-  var grid = document.getElementById('teamGrid');
-  var html = '';
 
-  teamMembers.forEach(function (member, idx) {
-    var bgStyle = member.image ? 'background-image: url(' + member.image + '); background-size: cover; background-position: center;' : '';
-    html += '<div class="team-card" data-team-idx="' + idx + '" role="button" tabindex="0" aria-label="View profile for ' + member.name + '" style="' + bgStyle + '">'
-      + '<div class="card-overlay"></div>'
-      + '<div class="card-front">'
-      + '<p class="title">' + member.name + '</p>'
-      + '</div>'
-      + '<div class="card-back">'
-      + '<span class="view-profile-btn">View Profile</span>'
-      + '</div>'
-      + '</div>';
-  });
 
-  grid.innerHTML = html;
 
-  // Attach click handlers to open portfolio directly
-  grid.querySelectorAll('[data-team-idx]').forEach(function (card) {
-    card.addEventListener('click', function (e) {
-      window.open(teamMembers[parseInt(card.dataset.teamIdx)].links.portfolio, '_blank');
-    });
-    card.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') window.open(teamMembers[parseInt(card.dataset.teamIdx)].links.portfolio, '_blank');
-    });
-  });
-})();
 
-// ── TEAM MODAL ───────────────────────────────────────────
-
-function openTeamModal(member) {
-  var modal = document.getElementById('teamModal');
-  var avatar = document.getElementById('modalAvatar');
-  var nameEl = document.getElementById('modalName');
-  var bioEl = document.getElementById('modalBio');
-  var skillsEl = document.getElementById('modalSkills');
-  var linksEl = document.getElementById('modalLinks');
-
-  // Avatar
-  if (member.image) {
-    avatar.innerHTML = '<img src="' + member.image + '" alt="' + member.name + '" loading="lazy" width="80" height="80" style="width:100%;height:100%;object-fit:cover" />';
-  } else {
-    avatar.textContent = member.imagePlaceholder;
-  }
-
-  nameEl.textContent = member.name;
-  bioEl.textContent = member.bio;
-
-  // Skills
-  skillsEl.innerHTML = member.skills.map(function (skill) {
-    return '<span style="background:var(--bg2);border:1px solid var(--border);padding:0.4rem 1rem;border-radius:100px;font-size:0.85rem;color:var(--text-l);font-weight:500">' + skill + '</span>';
-  }).join('');
-
-  // Links
-  var linksHtml = '';
-  if (member.links.portfolio) {
-    linksHtml += '<a href="' + member.links.portfolio + '" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding:0.6rem 1.2rem;font-size:0.85rem"><i class="fas fa-globe"></i> Portfolio</a>';
-  }
-  if (member.links.linkedin) {
-    linksHtml += '<a href="' + member.links.linkedin + '" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding:0.6rem 1.2rem;font-size:0.85rem"><i class="fab fa-linkedin-in"></i> LinkedIn</a>';
-  }
-  if (member.links.github) {
-    linksHtml += '<a href="' + member.links.github + '" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding:0.6rem 1.2rem;font-size:0.85rem"><i class="fab fa-github"></i> GitHub</a>';
-  }
-  linksEl.innerHTML = linksHtml;
-
-  modal.style.display = 'flex';
-  document.body.style.overflow = 'hidden';
-}
-
-function closeTeamModal() {
-  document.getElementById('teamModal').style.display = 'none';
-  document.body.style.overflow = '';
-}
-
-document.getElementById('modalCloseBtn').addEventListener('click', closeTeamModal);
-document.getElementById('teamModal').addEventListener('click', function (e) {
-  if (e.target === this) closeTeamModal();
-});
 
 // ── TESTIMONIALS CAROUSEL ────────────────────────────────
 
@@ -367,7 +260,7 @@ document.getElementById('teamModal').addEventListener('click', function (e) {
     btn.disabled = true;
 
     try {
-      var res = await fetch('https://formspree.io/f/mzdokjqe', {
+      var res = await fetch('https://formspree.io/f/xkoykeeb', {
         method: 'POST',
         headers: { 'Accept': 'application/json' },
         body: formData

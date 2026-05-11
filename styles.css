@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
 *,
 *::before,
 *::after {
@@ -7,22 +9,22 @@
 }
 
 :root {
-  --bg: #FAF9F6;
-  --bg2: #F2EFE9;
+  --bg: #FFFFFF;
+  --bg2: #F9FAFB;
   --card: #FFFFFF;
   --accent: #14B8A6;
-  --accent-hover: #0D9488;
+  --accent-hover: #0F766E;
   --border: rgba(0, 0, 0, 0.05);
   --border-hover: rgba(0, 0, 0, 0.1);
   --text-l: #09090B;
   --text-p: #27272A;
   --text-m: #52525B;
-  --glass: rgba(250, 249, 246, 0.7);
+  --glass: rgba(255, 255, 255, 0.7);
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.12);
-  --shadow-2: 0 16px 30px hsla(345, 30%, 20%, 0.10);
-  --shadow-4: 0 25px 50px hsla(345, 30%, 20%, 0.08);
+  --shadow-2: 0 16px 30px rgba(20, 184, 166, 0.1);
+  --shadow-4: 0 25px 50px rgba(20, 184, 166, 0.08);
 
   --ease: cubic-bezier(0.23, 1, 0.32, 1);
 }
@@ -34,7 +36,7 @@ html {
 
 body {
   font-family: 'Inter', sans-serif;
-  background: linear-gradient(to bottom, #FAF9F6, #F2EFE9);
+  background: linear-gradient(to bottom, #FFFFFF, #F9FAFB);
   color: var(--text-p);
   line-height: 1.6;
   overflow-x: hidden;
@@ -201,9 +203,9 @@ h3 {
   background: rgba(250, 249, 246, 0.85);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
-  border: 1px solid rgba(15, 118, 110, 0.15);
+  border: 1px solid rgba(20, 184, 166, 0.15);
   border-radius: 999px;
-  box-shadow: 0 4px 24px rgba(15, 118, 110, 0.08), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+  box-shadow: 0 4px 24px rgba(20, 184, 166, 0.08), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
   height: 48px;
   width: 90vw;
   max-width: 1100px;
@@ -244,10 +246,11 @@ h3 {
 }
 
 .nav-links a {
-  font-size: 0.82rem;
+  font-family: 'EB Garamond', serif;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--text-p);
-  letter-spacing: 0.3px;
+  letter-spacing: 0.5px;
   transition: color 0.25s var(--ease);
   position: relative;
   padding-bottom: 2px;
@@ -285,7 +288,7 @@ h3 {
   height: 36px;
   background: transparent;
   color: var(--accent) !important;
-  border: 1px solid rgba(15, 118, 110, 0.5);
+  border: 1px solid rgba(20, 184, 166, 0.5);
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 600;
@@ -298,7 +301,7 @@ h3 {
   background: var(--accent);
   border-color: var(--accent);
   color: #ffffff !important;
-  box-shadow: 0 0 18px rgba(15, 118, 110, 0.25);
+  box-shadow: 0 0 18px rgba(20, 184, 166, 0.25);
 }
 
 .hamburger {
@@ -973,9 +976,11 @@ section {
 }
 
 .card .content p {
-  font-size: 0.95rem;
-  line-height: 1.6em;
+  font-family: 'EB Garamond', serif;
+  font-size: 1.15rem;
+  line-height: 1.5em;
   color: var(--text-p);
+  font-weight: 400;
 }
 
 .card .content {
@@ -1044,7 +1049,7 @@ section {
   position: relative;
   background: rgba(250, 249, 246, 0.70);
   padding: 24px;
-  border: 1px solid rgba(15, 118, 110, 0.12);
+  border: 1px solid rgba(20, 184, 166, 0.12);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-radius: 14px;
@@ -1064,9 +1069,9 @@ section {
   transform: rotateX(3deg) rotateY(-2deg) !important;
   border-color: var(--accent) !important;
   box-shadow:
-    0 0 30px rgba(15, 118, 110, 0.25),
-    0 0 15px rgba(15, 118, 110, 0.15),
-    inset 0 0 20px rgba(15, 118, 110, 0.1),
+    0 0 30px rgba(20, 184, 166, 0.25),
+    0 0 15px rgba(20, 184, 166, 0.15),
+    inset 0 0 20px rgba(20, 184, 166, 0.1),
     inset 0 0 0 1.5px rgba(255, 255, 255, 0.6) !important;
   background: rgba(250, 249, 246, 0.95) !important;
   transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1) !important;
@@ -1216,7 +1221,7 @@ section {
 
 .port-card.service-item:hover {
   box-shadow: var(--shadow-4);
-  border-color: rgba(15, 118, 110, 0.3);
+  border-color: rgba(20, 184, 166, 0.3);
 }
 
 /* Maintain project image styling within the new card */
@@ -1250,7 +1255,7 @@ section {
 
 /* CTA Card Support */
 .port-card.cta-card {
-  background: rgba(15, 118, 110, 0.03);
+  background: rgba(20, 184, 166, 0.03);
   border: 1px dashed var(--accent);
 }
 
@@ -1260,209 +1265,12 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--bg2) 0%, rgba(15, 118, 110, 0.1) 100%);
+  background: linear-gradient(135deg, var(--bg2) 0%, rgba(20, 184, 166, 0.1) 100%);
   font-size: 4rem;
   color: var(--accent);
 }
 
-/* TEAM */
-.team {
-  background: linear-gradient(rgba(250, 249, 246, 0.8), rgba(250, 249, 246, 0.8)), url('assets/images/TeamBG.png');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  border-top: 1px solid var(--border);
-  padding: 3rem 0 6rem;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-}
 
-.team-grid {
-  display: flex;
-  flex-wrap: nowrap;
-  /* Force one row */
-  justify-content: center;
-  gap: 2.5rem;
-  margin-top: 2.5rem;
-  width: 100%;
-}
-
-/* Developer Cards (Uiverse.io - modified) */
-.team-card {
-  color: #ffffff;
-  width: 266px;
-  height: 356px;
-  position: relative;
-  outline: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 16px;
-  line-height: 150%;
-  padding: 20px;
-  background: var(--bg2);
-  transition: all 0.5s var(--ease);
-  overflow: hidden;
-  cursor: pointer;
-  border: none;
-  flex-shrink: 0;
-  /* Prevent squishing */
-}
-
-.card-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.2) 50%, rgba(0, 0, 0, 0) 100%);
-  z-index: 1;
-}
-
-.card-front {
-  bottom: 20px;
-  left: 0;
-  position: absolute;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  text-align: center;
-  transition: transform 0.8s cubic-bezier(0.785, 0.135, 0.150, 0.860);
-  z-index: 2;
-}
-
-.title {
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin: 0;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-}
-
-.title::after {
-  content: "";
-  display: block;
-  width: 30%;
-  height: 2px;
-  margin: 8px auto 0;
-  background-color: var(--accent);
-  border-radius: 2px;
-}
-
-.card-back {
-  transform: translateX(120%);
-  transition: transform 0.8s cubic-bezier(0.785, 0.135, 0.150, 0.860);
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  height: 100%;
-  text-align: center;
-  padding: 0 1rem 20px;
-  color: #ffffff;
-  z-index: 2;
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-}
-
-.view-profile-btn {
-  background: transparent;
-  color: white;
-  padding: 0.3rem 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  border-radius: 0;
-  font-size: 0.65rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 2.5px;
-  transition: all 0.3s var(--ease);
-}
-
-.team-card:hover {
-  box-shadow: var(--shadow-lg);
-}
-
-.team-card:hover .view-profile-btn {
-  background: transparent;
-  color: #fff;
-  border-color: rgba(255, 255, 255, 1);
-  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
-}
-
-.team-card:hover .card-front {
-  transform: translateX(-100%);
-}
-
-.team-card:hover .card-back {
-  transform: translateX(0);
-}
-
-/* MODAL */
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(24, 24, 27, 0.4);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-  z-index: 2000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-  animation: fadeIn 0.2s ease;
-}
-
-.modal-content {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  width: 100%;
-  max-width: 600px;
-  padding: 3rem;
-  position: relative;
-  animation: slideUp 0.3s var(--ease);
-  box-shadow: var(--shadow-lg);
-}
-
-.modal-close {
-  position: absolute;
-  top: 1.5rem;
-  right: 1.5rem;
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--text-l);
-  transition: 0.3s;
-}
-
-.modal-close:hover {
-  background: var(--bg2);
-}
-
-.modal-header {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-  margin-bottom: 2rem;
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 2rem;
-}
-
-.modal-avatar {
-  width: 80px;
-  height: 80px;
-  border-radius: 12px;
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--text-m);
-}
 
 /* TESTIMONIALS */
 .testimonials {
@@ -1511,7 +1319,7 @@ section {
 .testimonial-card:hover {
   border-color: var(--accent);
   background: rgba(250, 249, 246, 0.06);
-  box-shadow: 0 30px 60px rgba(15, 118, 110, 0.1);
+  box-shadow: 0 30px 60px rgba(20, 184, 166, 0.1);
 }
 
 .testimonial-quote {
@@ -1527,11 +1335,12 @@ section {
 }
 
 .testimonial-card blockquote {
-  font-size: 1.6rem;
+  font-family: 'EB Garamond', serif;
+  font-size: 2rem;
   color: var(--text-l);
-  line-height: 1.8;
-  margin-bottom: 3rem;
-  font-weight: 500;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  font-weight: 400;
   position: relative;
   z-index: 2;
   letter-spacing: -0.01em;
@@ -1578,7 +1387,7 @@ section {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: rgba(15, 118, 110, 0.2);
+  background: rgba(20, 184, 166, 0.2);
   cursor: pointer;
   transition: all 0.4s var(--ease);
   border: none;
@@ -1628,7 +1437,7 @@ section {
   background: rgba(250, 249, 246, 0.75);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(15, 118, 110, 0.15);
+  border: 1px solid rgba(20, 184, 166, 0.15);
   border-radius: 16px;
   padding: 1.8rem 1.5rem;
   text-align: center;
@@ -1640,7 +1449,7 @@ section {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  box-shadow: 0 8px 32px rgba(15, 118, 110, 0.06);
+  box-shadow: 0 8px 32px rgba(20, 184, 166, 0.06);
   transition: border-color 0.4s var(--ease), box-shadow 0.4s var(--ease);
   position: relative;
   overflow: hidden;
@@ -1656,8 +1465,8 @@ section {
   inset: 0;
   background: linear-gradient(135deg,
       transparent 0%,
-      rgba(15, 118, 110, 0.06) 40%,
-      rgba(15, 118, 110, 0.12) 60%,
+      rgba(20, 184, 166, 0.06) 40%,
+      rgba(20, 184, 166, 0.12) 60%,
       transparent 100%);
   opacity: 0;
   transform: translateX(-100%) translateY(-100%);
@@ -1678,8 +1487,8 @@ section {
 }
 
 .process-step-card:hover {
-  border-color: rgba(15, 118, 110, 0.4);
-  box-shadow: 0 0 0 1px rgba(15, 118, 110, 0.15), 0 16px 48px rgba(15, 118, 110, 0.14);
+  border-color: rgba(20, 184, 166, 0.4);
+  box-shadow: 0 0 0 1px rgba(20, 184, 166, 0.15), 0 16px 48px rgba(20, 184, 166, 0.14);
 }
 
 /* Removed hover line */
@@ -1687,8 +1496,8 @@ section {
 .process-step-icon {
   width: 52px;
   height: 52px;
-  background: rgba(15, 118, 110, 0.08);
-  border: 1px solid rgba(15, 118, 110, 0.2);
+  background: rgba(20, 184, 166, 0.08);
+  border: 1px solid rgba(20, 184, 166, 0.2);
   border-radius: 14px;
   display: flex;
   align-items: center;
@@ -1740,8 +1549,8 @@ section {
   letter-spacing: 1.5px;
   text-transform: uppercase;
   color: var(--accent);
-  background: rgba(15, 118, 110, 0.08);
-  border: 1px solid rgba(15, 118, 110, 0.15);
+  background: rgba(20, 184, 166, 0.08);
+  border: 1px solid rgba(20, 184, 166, 0.15);
   border-radius: 100px;
   padding: 0.3rem 0.9rem;
 }
@@ -1749,7 +1558,7 @@ section {
 .process-arrow {
   flex-shrink: 0;
   width: 60px;
-  color: rgba(15, 118, 110, 0.4);
+  color: rgba(20, 184, 166, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1809,8 +1618,17 @@ section {
 .footer-form-col h3 {
   color: var(--text-l);
   font-size: 1.8rem;
-  margin-bottom: 2rem;
+  margin-bottom: 0.8rem;
   font-weight: 700;
+}
+
+.form-subtitle {
+  font-family: 'EB Garamond', serif;
+  font-size: 1.1rem;
+  color: var(--text-m);
+  margin-bottom: 2.2rem;
+  opacity: 0.8;
+  font-weight: 400;
 }
 
 .footer-form-col input,
@@ -1982,7 +1800,7 @@ section {
   border-color: var(--accent);
   outline: none;
   background: #ffffff;
-  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.05);
+  box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.05);
 }
 
 .contact-form textarea {
@@ -2613,8 +2431,9 @@ section {
   }
 
   .mobile-menu a {
-    font-size: 1.6rem;
-    font-weight: 700;
+    font-family: 'EB Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 500;
   }
 }
 
